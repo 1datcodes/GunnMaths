@@ -27,6 +27,8 @@ const markdown = `
 - Andersen Tanriverdi (2023-24, 2024-25)
 - Neeraj Gummalam (2024-25)
 - Davide Illouz and Agustya Sinha(2025-26)
+- Ellie Chang (2025-26)
+- Rafael Frans (2025-26)
 - Thanks to our teacher Mrs. Hlasek, Mr. Hahn and Ms. Congress for helping us out with past year resources!
 - Thanks to Jesse Li for helping us out with the website design/color schemes (iykyk)
 # Contact Us
@@ -35,6 +37,7 @@ const markdown = `
 - Kaicheng Luo (Class of 2025) [kaichengluo888@gmail.com](kaichengluo888@gmail.com)
 - Grace Liu (Class of 2026)
 - Aakash Koneru (Class of 2026) [aakash.koneru1@gmail.com](aakash.koneru1@gmail.com)
+- Eva Xu (Class of 2027) [ex45730@pausd.us](mailto:ex45730@pausd.us)
 ## Our Location
 - Henry M. Gunn High School, no classroom 
 # Other Resources
